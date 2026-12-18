@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f3f3f3;
+    color: #555555;
+  }
+}
+
+.font-malayalam {
+  font-family: 'Baloo Chettan 2', 'Poppins', sans-serif;
+}
+
+.page-header-banner {
+  background: linear-gradient(rgba(0, 0, 0, 0.58), rgba(0, 0, 0, 0.58)),
+    url('/img/IMG_6381.JPG') center/cover no-repeat;
+}
