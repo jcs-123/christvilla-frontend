@@ -44,7 +44,7 @@ const menuGroups = [
       { label: 'Board of Directors', to: '/admin/board-directors', icon: Users },
       { label: 'Former Directors', to: '/admin/former-directors', icon: UserCheck },
       { label: 'Trust Members', to: '/admin/trust-members', icon: Award },
-      { label: 'Sisters Worked Here', to: '/admin/sisters', icon: HeartHandshake },
+      { label: 'Sisters Who Worked Here', to: '/admin/sisters', icon: HeartHandshake },
       { label: 'Caretakers & Staff', to: '/admin/caretakers', icon: Briefcase },
     ],
   },

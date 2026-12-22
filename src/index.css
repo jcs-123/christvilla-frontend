@@ -5,11 +5,13 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
   }
   body {
     font-family: 'Poppins', sans-serif;
-    background-color: #f3f3f3;
+    background-color: #ffffff;
     color: #555555;
+    overflow-x: hidden;
   }
 }
 
@@ -18,6 +20,56 @@
 }
 
 .page-header-banner {
-  background: linear-gradient(rgba(0, 0, 0, 0.58), rgba(0, 0, 0, 0.58)),
+  background: linear-gradient(
+      to right,
+      rgba(17, 24, 15, 0.85),
+      rgba(17, 24, 15, 0.58)
+    ),
     url('/img/IMG_6381.JPG') center/cover no-repeat;
+}
+
+@layer components {
+  .card-animated {
+    @apply transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-2 hover:border-primary/60 hover:shadow-[0_18px_36px_-12px_rgba(122,183,48,0.25)];
+  }
+}
+
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-hero-fade-up {
+  animation: heroFadeUp 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-hero-delay-1 {
+  animation-delay: 120ms;
+}
+
+.animate-hero-delay-2 {
+  animation-delay: 240ms;
+}
+
+.animate-hero-delay-3 {
+  animation-delay: 360ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-hero-fade-up {
+    animation: none;
+  }
+  .card-animated {
+    transition: none;
+    transform: none;
+  }
 }

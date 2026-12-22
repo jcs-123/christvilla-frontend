@@ -79,6 +79,10 @@ export default function App() {
               path="/InstitutionsAtCompount"
               element={<InstitutionsAtCompoundPage />}
             />
+            <Route
+              path="/InstitutionsAtCompound"
+              element={<InstitutionsAtCompoundPage />}
+            />
             <Route path="/StAnns" element={<StAnnsPage />} />
             <Route
               path="/ManakkodySavioHome"

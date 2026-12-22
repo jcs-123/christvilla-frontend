@@ -14,7 +14,7 @@ const initialForm = {
 };
 
 const mealLabels = {
-  BreakFast: 'Break Fast',
+  BreakFast: 'Breakfast',
   Lunch: 'Lunch',
   Tiffin: 'Tiffin',
   fullDay: 'Full Day',

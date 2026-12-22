@@ -22,8 +22,7 @@ export function BoardOfDirectorsPage() {
   const { items, loading } = usePublicList('/public/board-of-directors');
   return (
     <PersonGrid
-      subtitle="Directors"
-      title="BOARD OF DIRECTORS"
+      title="Board of Directors"
       items={items}
       loading={loading}
       folder="boardOfDirectors"
@@ -36,7 +35,7 @@ export function FormerDirectorsPage() {
   return (
     <PersonGrid
       subtitle="Directors"
-      title="FORMER DIRECTORS"
+      title="Former Directors"
       items={items}
       loading={loading}
       folder="formerDirectors"
@@ -49,7 +48,7 @@ export function TrustMembersPage() {
   return (
     <PersonGrid
       subtitle="Administration"
-      title="TRUST MEMBERS"
+      title="Trust Members"
       items={items}
       loading={loading}
       folder="trustmembers"
@@ -62,7 +61,7 @@ export function SistersPage() {
   return (
     <PersonGrid
       subtitle="CMC Congregation"
-      title="SISTERS WHO WORKED HERE"
+      title="Sisters Who Worked Here"
       items={items}
       loading={loading}
       folder="sistersWhoWorkedHere"
@@ -76,7 +75,7 @@ export function CaretakersPage() {
   return (
     <PersonGrid
       subtitle="Staff"
-      title="CARETAKERS AND OFFICE STAFFS"
+      title="Caretakers and Office Staff"
       items={items}
       loading={loading}
       folder="caretakersAndOfficeStaffs"
@@ -90,7 +89,7 @@ export function BirthdaysPage() {
   return (
     <PersonGrid
       subtitle="Celebrations"
-      title="TODAY'S BIRTHDAYS"
+      title="Today's Birthdays"
       items={items}
       loading={loading}
       folder="inmates"
